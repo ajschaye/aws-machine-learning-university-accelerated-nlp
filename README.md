@@ -43,6 +43,9 @@ Lecture 3
 
 __Final Project:__ Practice working with a "real-world" NLP dataset for the final project. Final project dataset is in the [data/final_project folder](https://github.com/aws-samples/aws-machine-learning-university-accelerated-nlp/tree/master/data/final_project). For more details on the final project, check out [this notebook](https://github.com/aws-samples/aws-machine-learning-university-accelerated-nlp/blob/master/notebooks/MLA-NLP-Lecture1-Final-Project.ipynb).
 
+## Setup
+The notebooks need __Python 3.11__. The packages in `requirements.txt` and `mlu-nlp.yml` don't install on Python 3.9, which the notebooks used before. Create an environment with `conda env create -f mlu-nlp.yml`, or run `pip install -r requirements.txt` in a Python 3.11 environment, and select it as the notebook kernel.
+
 ## Interactives/Visuals
 Interested in visual, interactive explanations of core machine learning concepts? Check out our [MLU-Explain articles](https://mlu-explain.github.io/) to learn at your own pace! 
 
